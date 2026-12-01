@@ -1,0 +1,83 @@
+/* dev-expert · anti-slop: P5 H5 E5 S4 R5 V4 */
+/* 全站设计令牌：所有颜色、字体、间距、层级均在此声明，其他样式只引用变量 */
+:root {
+  /* 原始色板（品牌橙沿用原站 #ff8000 的感知等价色） */
+  --brand-orange: oklch(0.73 0.17 58);
+  --brand-orange-deep: oklch(0.63 0.19 50);
+  --brand-orange-wash: oklch(0.96 0.035 68);
+  --ink-900: oklch(0.20 0.02 260);
+  --ink-800: oklch(0.28 0.02 260);
+  --ink-600: oklch(0.43 0.02 260);
+  --ink-400: oklch(0.60 0.015 260);
+  --paper-000: oklch(1 0 0);
+  --paper-100: oklch(0.985 0.002 80);
+  --paper-200: oklch(0.965 0.005 80);
+  --line-200: oklch(0.91 0.006 260);
+  --line-300: oklch(0.86 0.008 260);
+  --overlay-70: oklch(0.20 0.03 260 / 0.70);
+  --overlay-45: oklch(0.20 0.03 260 / 0.45);
+
+  /* 语义色 */
+  --color-primary: var(--brand-orange);
+  --color-primary-strong: var(--brand-orange-deep);
+  --color-primary-soft: var(--brand-orange-wash);
+  --color-text: var(--ink-900);
+  --color-text-secondary: var(--ink-600);
+  --color-text-muted: var(--ink-400);
+  --color-bg: var(--paper-000);
+  --color-bg-alt: var(--paper-100);
+  --color-surface: var(--paper-000);
+  --color-border: var(--line-200);
+  --color-border-strong: var(--line-300);
+  --color-dark: var(--ink-800);
+  --color-on-dark: var(--paper-000);
+  --color-on-dark-muted: oklch(0.78 0.01 260);
+  --color-danger: oklch(0.58 0.21 25);
+  --color-success: oklch(0.65 0.14 155);
+
+  /* 字体配对：标题偏几何无衬线，正文偏中性无衬线 */
+  --font-display: "HarmonyOS Sans SC", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+  --font-body: "Inter", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  /* 4px 栅格 */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+  --space-24: 6rem;
+
+  /* 圆角与阴影 */
+  --radius-xs: 0.25rem;
+  --radius-sm: 0.5rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1.25rem;
+  --radius-pill: 999px;
+  --shadow-sm: 0 2px 12px oklch(0.20 0.03 260 / 0.06);
+  --shadow-md: 0 12px 36px oklch(0.20 0.03 260 / 0.12);
+  --shadow-lg: 0 28px 72px oklch(0.20 0.03 260 / 0.18);
+
+  /* 动效与层级 */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --duration-fast: 150ms;
+  --duration-normal: 280ms;
+  --duration-slow: 560ms;
+  --z-dropdown: 100;
+  --z-sticky: 200;
+  --z-overlay: 300;
+  --z-modal: 400;
+  --z-toast: 500;
+
+  /* 布局 */
+  --container: 1200px;
+  --topbar-h: 2.5rem;
+  --header-h: 6rem;
+}

@@ -1,0 +1,18 @@
+# 本地敏感配置：含数据库账号与后台初始密码，禁止提交到 GitHub
+/config/config.php
+
+# 抓取原站与研究过程文件，不属于交付物
+/_research/
+/.ai-memory/
+/.workbuddy/
+
+# 运行时上传内容（目录占位文件保留）
+/public/uploads/*
+!/public/uploads/.gitkeep
+
+# 系统 / 编辑器 / 依赖
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+node_modules/
