@@ -80,6 +80,33 @@ mysql -u root -p < database/seed.sql
 - 图片沿用原站远程 URL，格式为 `https://www.hanon.cc/...`；如原站下线，可在后台“图片资源”与对应模块中统一替换为本地 `uploads/` 路径。
 - 首页导航中的内链沿用原站路径（如 `/yiqi/yiqitj`）；若只部署首页，可在后台将链接改为完整外部 URL。
 
+## GitHub Pages 静态预览
+
+仓库 `https://github.com/zhukaikobe/Hanon.git` 已配置从 `main` 分支的 `/docs` 目录发布 Pages：
+
+- 预览地址：`https://zhukaikobe.github.io/Hanon/`
+- 该地址只展示静态设计预览（对应 `tools/preview.html`），**不能运行 PHP 后台、不能连接 MySQL**。图片仍直接引用原站 URL。
+- `docs/assets/` 是 `public/assets/` 的副本；修改前台样式后，需要同步更新 `docs/assets/` 才能反映到 Pages 预览。
+- 若 Pages 未自动启用：进入仓库 **Settings → Pages → Build and deployment**，Source 选 **Deploy from a branch**，Branch 选 `main`、目录选 `/docs`，保存即可。
+
+## Git 仓库说明
+
+- `config/config.php` 含数据库账号与后台初始密码，已加入 `.gitignore`，**不会提交到 GitHub**。示例文件为 `config/config.example.php`。
+- 在新机器克隆后，先执行 `cp config/config.example.php config/config.php` 并填写真实数据库信息，再按上面“安装步骤”部署。
+- 本机仓库已关联远程 `origin`：
+
+```bash
+git remote -v
+git push -u origin main
+```
+
+- 提交身份已设为 `zhukaikobe <zhukaikobe@users.noreply.github.com>`，如需改成你自己的邮箱：
+
+```bash
+git config user.name "你的名字"
+git config user.email "你的邮箱"
+```
+
 ## 已知限制
 
 - 仅重做首页与后台；原站产品/应用/行业等二级详情页不在本次范围内，导航链接指向原站对应地址。
